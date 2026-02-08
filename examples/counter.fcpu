@@ -1,0 +1,9 @@
+; Simple counter - increments r1 each tick
+mov r1 0
+:loop
+inc r1
+teq r1 10
+jmp :done
+jmp :loop
+:done
+hlt

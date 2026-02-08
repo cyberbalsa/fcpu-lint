@@ -1,0 +1,11 @@
+; Fibonacci sequence in registers r1, r2
+; Stops when r2 exceeds 100
+mov r1 0
+mov r2 1
+:loop
+mov r3 r2
+add r2 r1 r2
+mov r1 r3
+tgt r2 100
+hlt           ; halt if r2 > 100 (test true = execute next)
+jmp :loop     ; otherwise loop

@@ -1,0 +1,27 @@
+{
+  "name": "fcpu-lint",
+  "version": "1.0.0",
+  "description": "Linter and simulator for FCPU Factorio mod assembly",
+  "main": "dist/src/cli.js",
+  "bin": {
+    "fcpu-lint": "dist/src/cli.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.test.json",
+    "start": "node dist/src/cli.js",
+    "test": "tsc -p tsconfig.test.json && node --test dist/test/parser.test.js dist/test/linter.test.js dist/test/simulator.test.js",
+    "lint": "node dist/src/cli.js"
+  },
+  "keywords": ["factorio", "fcpu", "linter", "simulator", "assembly"],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cyberbalsa/fcpu-lint.git"
+  },
+  "files": ["dist/src", "examples", "README.md"],
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@types/node": "^25.2.2",
+    "typescript": "^5.9.3"
+  }
+}

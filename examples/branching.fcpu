@@ -1,0 +1,12 @@
+; Branching test - calculates max(r1, r2) -> r3
+mov r1 15
+mov r2 20
+
+; Compare and branch
+bgt r1 r2 :r1_bigger
+mov r3 r2           ; r2 is bigger or equal
+jmp :done
+:r1_bigger
+mov r3 r1           ; r1 is bigger
+:done
+hlt

@@ -1,0 +1,8 @@
+; Test error detection
+foo r1 r2         ; unknown opcode
+add r1            ; wrong operand count
+mov ipt 5         ; write to read-only
+jmp :nowhere      ; undefined label
+mov r65 1         ; register out of range
+div r1 0          ; division by zero
+:unused_label     ; unused label

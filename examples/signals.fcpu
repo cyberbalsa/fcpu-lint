@@ -1,0 +1,8 @@
+; Signal manipulation example
+mov r1 42[item=iron-plate]
+mov r2 100[item=copper-plate]
+mov out1 r1
+mov out2 r2
+ssv r1 99           ; change value, keep type
+sst r2 [fluid=water] ; change type, keep value
+hlt

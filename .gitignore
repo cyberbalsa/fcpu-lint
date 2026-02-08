@@ -1,0 +1,8 @@
+node_modules/
+reference/
+.claude/
+PLAN.md
+dist/test/
+dist/*.js
+dist/*.d.ts
+dist/*.js.map
